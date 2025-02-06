@@ -6,9 +6,6 @@ We are also going to have a refresh about a few other aspects of Python Programm
 
 ## For you to do:
 
-First [Repl for variable and operators](https://replit.com/@L3python2023/Chapter-2-Variables-expressions-and-statements#main.py)
-
-Next [Repl for Turtle problems](https://replit.com/@L3python2023/Chapter-3-Hello-little-turtles)
 
 ### Variables and Operators
 
@@ -16,7 +13,9 @@ The material for this lesson is based on [Chapter 2: Variables, expressions and 
 
 For this lesson, you will be required to complete the  exercises below. 
 
-Make sure to write your solutions in the `main.py` file.
+Create a folder in pythonanywhere called T1 Solutions
+
+Make sure to write your solutions in a file called `T1W1.py`.
 
 
 1. Take the sentence: All work and no play makes Jack a dull boy. Store each word in a separate variable, then print out the sentence on one line using print.
@@ -68,7 +67,9 @@ The material for this lesson is based on [Chapter 3: Hello, little turtles](http
 
 For this lesson, you will be required to complete the  exercises below. 
 
-Make sure to write your solutions in the `main.py` file.
+Create a file for your solutions in the `T1W1 solutions` folder called T1W1TurtleProblems.py .
+
+Create an account in [Trinket.io](https://trinket.io/signup). For the turtle problems below, create your solution in Trinket, but once working, copy your code into the correct file in pythonanywhere.
 
 
 1. Write a program that prints `We like Python's turtles!` 1000 times.
