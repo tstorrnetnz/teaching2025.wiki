@@ -69,16 +69,16 @@ For this lesson, you will be required to complete the  exercises below.
 
 Create a file for your solutions in the `T1W1 solutions` folder called T1W1TurtleProblems.py .
 
-Create an account in [Trinket.io](https://trinket.io/signup). For the turtle problems below, create your solution in Trinket, but once working, copy your code into the correct file in pythonanywhere.
+Create an account in [Trinket.io](https://trinket.io/signup). For the turtle problems below, create your solution in Trinket, but once working, copy your code into the correct file in pythonanywhere. (TI =  do in Trinket.io first, then copy to pythonanywhere, PA = OK to do in pythonanywhere from the start)
 
 
-1. Write a program that prints `We like Python's turtles!` 1000 times.
+1. Write a program that prints `We like Python's turtles!` 1000 times. (PA)
 
 
-2. Give three attributes of your cellphone object. Give three methods of your cellphone.
+2. Give three attributes of your cellphone object. Give three methods of your cellphone. (PA)
 
 
-3. Write a program that uses a `for` loop to print
+3. Write a program that uses a `for` loop to print (PA)
 
     ```python
     One of the months of the year is January
@@ -86,10 +86,10 @@ Create an account in [Trinket.io](https://trinket.io/signup). For the turtle pro
     ...
     ```
 
-4. Suppose our turtle tess is at heading `0` — facing east. We execute the statement `tess.left(3645)`. What does tess do, and what is her final heading?
+4. Suppose our turtle tess is at heading `0` — facing east. We execute the statement `tess.left(3645)`. What does tess do, and what is her final heading? (TI)
 
 
-5. Assume you have the assignment `xs = [12, 10, 32, 3, 66, 17, 42, 99, 20]`
+5. Assume you have the assignment `xs = [12, 10, 32, 3, 66, 17, 42, 99, 20]`(PA)
 
   a. Write a loop that prints each of the numbers on a new line.
  
@@ -99,23 +99,23 @@ Create an account in [Trinket.io](https://trinket.io/signup). For the turtle pro
   d. Print the product of all the numbers in the list. (product means all multiplied together)
 
 
-6. Use `for` loops to make a turtle draw these regular polygons (regular means all sides the same lengths, all angles the same):
+6. Use `for` loops to make a turtle draw these regular polygons (regular means all sides the same lengths, all angles the same): (TI)
    - An equilateral triangle
    - A square
    - A hexagon (six sides)
    - An octagon (eight sides)
 
 
-7. A drunk pirate makes a random turn and then takes `100` steps forward, makes another random turn, takes another `100` steps, turns another random amount, etc. A social science student records the angle of each turn before the next 100 steps are taken. Her experimental data is `[160, -43, 270, -97, -43, 200, -940, 17, -86]`. (Positive angles are counter-clockwise.) Use a turtle to draw the path taken by our drunk friend.
+7. A drunk pirate makes a random turn and then takes `100` steps forward, makes another random turn, takes another `100` steps, turns another random amount, etc. A social science student records the angle of each turn before the next 100 steps are taken. Her experimental data is `[160, -43, 270, -97, -43, 200, -940, 17, -86]`. (Positive angles are counter-clockwise.) Use a turtle to draw the path taken by our drunk friend. (TI)
 
 
-8. Enhance your program above to also tell us what the drunk pirate’s heading is after he has finished stumbling around. (Assume he begins at heading `0`).
+8. Enhance your program above to also tell us what the drunk pirate’s heading is after he has finished stumbling around. (Assume he begins at heading `0`). (TI)
 
 
-9. If you were going to draw a regular polygon with 18 sides, what angle would you need to turn the turtle at each corner?
+9. If you were going to draw a regular polygon with 18 sides, what angle would you need to turn the turtle at each corner? (TI)
 
 
-10. At the interactive prompt, anticipate what each of the following lines will do, and then record what happens. Score yourself, giving yourself one point for each one you anticipate correctly:
+10. At the interactive prompt, anticipate what each of the following lines will do, and then record what happens. Score yourself, giving yourself one point for each one you anticipate correctly: (TI)
 
 ```python
 >>> import turtle
@@ -131,7 +131,7 @@ Create an account in [Trinket.io](https://trinket.io/signup). For the turtle pro
 >>> tess.forward(-100)
 ```
 
-11. Write a program to draw a shape like this:
+11. Write a program to draw a shape like this: (TI)
 
 ![Star](assets/star.png)
 
@@ -142,14 +142,14 @@ Hints:
 
 - You can hide a turtle behind its invisibility cloak if you don’t want it shown. It will still draw its lines if its pen is down. The method is invoked as `tess.hideturtle()`. To make the turtle visible again, use `tess.showturtle()`.
 
-12. Write a program to draw a face of a clock that looks something like this:
+12. Write a program to draw a face of a clock that looks something like this: (TI)
 
 ![Clock face](assets/clock_face.png)
 
-13. Create a turtle, and assign it to a variable. When you ask for its type, what do you get?
+13. Create a turtle, and assign it to a variable. When you ask for its type, what do you get? (TI)
 
 
-14. What is the collective noun for turtles? (Hint: they don’t come in _herds_.)
+14. What is the collective noun for turtles? (Hint: they don’t come in _herds_.) (lol)
 
 
-15. What the collective noun for pythons? Is a python a viper? Is a python venomous?
+15. What the collective noun for pythons? Is a python a viper? Is a python venomous? (lol)
