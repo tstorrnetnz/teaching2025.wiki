@@ -133,7 +133,7 @@ Create an account in [Trinket.io](https://trinket.io/signup). For the turtle pro
 
 11. Write a program to draw a shape like this: (TI)
 
-![Star](assets/star.png)
+![Star](https://learnpythontherightway.com/chapter/Chapter-3/03-07-star.png)
 
 Hints:
 
@@ -144,7 +144,7 @@ Hints:
 
 12. Write a program to draw a face of a clock that looks something like this: (TI)
 
-![Clock face](https://learnpythontherightway.com/chapter/Chapter-3/03-07-star.png)
+![Clock face](https://learnpythontherightway.com/chapter/Chapter-3/04-08-turtle-clock.png)
 
 13. Create a turtle, and assign it to a variable. When you ask for its type, what do you get? (TI)
 
