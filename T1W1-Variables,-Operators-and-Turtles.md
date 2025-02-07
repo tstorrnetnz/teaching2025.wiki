@@ -144,7 +144,7 @@ Hints:
 
 12. Write a program to draw a face of a clock that looks something like this: (TI)
 
-![Clock face](assets/clock_face.png)
+![Clock face](https://learnpythontherightway.com/chapter/Chapter-3/03-07-star.png)
 
 13. Create a turtle, and assign it to a variable. When you ask for its type, what do you get? (TI)
 
