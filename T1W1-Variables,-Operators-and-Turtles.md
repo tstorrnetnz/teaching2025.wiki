@@ -13,7 +13,7 @@ The material for this lesson is based on [Chapter 2: Variables, expressions and 
 
 For this lesson, you will be required to complete the  exercises below. 
 
-Create a folder in pythonanywhere called T1 Solutions
+Create a folder in pythonanywhere called T1Solutions
 
 Make sure to write your solutions in a file called `T1W1.py`.
 
