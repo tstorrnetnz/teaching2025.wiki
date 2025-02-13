@@ -9,7 +9,7 @@ Conditionals - if and else's should also be very familiar to you.
 
 Chapter 5 has a series of exercises to help you revise these essential parts of programming.
 
-Chapter 6 continues the work on functions by including return values and unit testing.
+[Chapter 6](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-6-exercises) continues the work on functions by including return values and unit testing.
 
 ## Chapter 4 Exercises
 
