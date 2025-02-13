@@ -4,7 +4,9 @@ You should remember that functions execute a block of code, for example:
 
 `def draw_a_circle()`
 
-[Chapter 4 ](https://replit.com/@L3python2023/Chapter-4-Functions)has a series of exercises to help you revise functions. 
+Chapter 4 has a series of exercises to help you revise functions.
+
+## Chapter 4
 
 
     1. Write a void (non-fruitful) function to draw a square. Use it in a program to draw the image shown below. Assume each side is 20 units. (Hint: notice that the turtle has already moved away from the ending point of the last square when the program ends.) 
