@@ -4,7 +4,7 @@ You should remember that functions execute a block of code, for example:
 
 `def draw_a_circle()`
 
-Chapter 4 has a series of exercises to help you revise functions.
+[Chapter 4](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-4-exercises) has a series of exercises to help you revise functions.
 Conditionals - if and else's should also be very familiar to you.
 
 Chapter 5 has a series of exercises to help you revise these essential parts of programming.
