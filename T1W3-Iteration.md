@@ -28,27 +28,29 @@ Here are the repls that I used in teaching:
 
 1. Count how many words occur in a list up to and including the first occurrence of the word “sam”. (Write your unit tests for this case too. What if “sam” does not occur?)
 
-1. Write a function, is_prime, which takes a single integer argument and returns True when the argument is a prime number and False otherwise. Add tests for cases like this:
+1. Write a function, is_prime, which takes a single integer argument and returns True when the argument is a prime number and False otherwise. Add tests for cases like this:  
+    ```
 
-```
+    test(is_prime(11))
 
-test(is_prime(11))
+    test(not is_prime(35))
 
-test(not is_prime(35))
+    test(is_prime(19911121))  
 
-test(is_prime(19911121))
+    ``` 
+ 
+   The last case could represent your birth date. Were you born on a prime day? In a class of 100 students, how many do you think would have prime birth dates?
 
-```
 
-The last case could represent your birth date. Were you born on a prime day? In a class of 100 students, how many do you think would have prime birth dates?
+
 
 1. Write a function num_even_digits(n) that counts the number of even digits in n. These tests should pass:
-```
+    ```
 
-test(num_even_digits(123456) == 3)
-test(num_even_digits(2468) == 4)
-test(num_even_digits(1357) == 0)
-test(num_even_digits(0) == 1)
+    test(num_even_digits(123456) == 3)
+    test(num_even_digits(2468) == 4)
+    test(num_even_digits(1357) == 0)
+    test(num_even_digits(0) == 1)
 
-```
+    ```
 
