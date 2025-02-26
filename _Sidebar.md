@@ -8,7 +8,7 @@
 
 [T1W3 Iteration](https://github.com/tstorrnetnz/teaching2025/wiki/T1W3-Iteration)
 
-T1W4 Strings
+[T1W4 Strings](https://github.com/tstorrnetnz/teaching2025/wiki/T1W4-Strings)
 
 T1W5 Tuples and Lists
 
