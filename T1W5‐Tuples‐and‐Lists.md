@@ -12,10 +12,9 @@ car = ("Toyota", "Camry", "US9401", 1995, 302335, "silver", 1998)
 
 ## For you to do:
 
-The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W5%E2%80%90Tuples%E2%80%90and%E2%80%90Lists#chapter-11-excercises) and the supporting material in [Chapter 9 ](https://learnpythontherightway.com/chapter/chapter-9.html)will help you revise tuples. Note that some of them do need you to have read Chapter 11, especially where the problems relate to how Python uses memory.
+The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W5%E2%80%90Tuples%E2%80%90and%E2%80%90Lists#chapter-11-excercises) and the supporting material in [Chapter 9 ](https://learnpythontherightway.com/chapter/chapter-9.html)will help you revise tuples. Note that some of them do need you to have read [Chapter 11](https://learnpythontherightway.com/chapter/chapter-11.html), especially where the problems relate to how Python uses memory.
 
 ## Chapter 11 excercises:
-Chapter 8's problems are quite fun - below are 13 problems on Strings. You will need to use [the supporting chapter to help you.](https://learnpythontherightway.com/chapter/chapter-8.html)
 
 I suggest you create a single file containing the test scaffolding from our previous chapters, and put all functions that require tests into that file.
 1. What is the Python interpreter’s response to the following?
