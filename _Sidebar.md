@@ -10,7 +10,7 @@
 
 [T1W4 Strings](https://github.com/tstorrnetnz/teaching2025/wiki/T1W4-Strings)
 
-T1W5 Tuples and Lists
+[T1W5 Tuples and Lists](https://github.com/tstorrnetnz/teaching2025/wiki/T1W5%E2%80%90Tuples%E2%80%90and%E2%80%90Lists)
 
 T1W7 Classes and Objects
 
