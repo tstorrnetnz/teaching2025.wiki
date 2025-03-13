@@ -12,7 +12,7 @@ We will look at Classes and Objects over two weeks.
 
 [Chapter 15](https://learnpythontherightway.com/chapter/chapter-15.html) of LPTRW has a reasonable introduction to this topic.
 
-I have [made a repl that shows how a car class can be used to store data](https://replit.com/@trevorstorr/CarsClassBetter#main.py), including the use of setter and getter methods.
+I have [made an example that shows how a car class can be used to store data](https://www.pythonanywhere.com/user/tstorr/files/home/tstorr/carone.py?edit), including the use of setter and getter methods.
 
 Using this repl as a guide:
 1. Create a person class that includes at least five fields (variables), setter and getter methods.
@@ -25,7 +25,7 @@ Following on from above, we will look a little further at how to use classes and
 
 This will mean that you can use a text or comma separated value (CSV) file as your source of data, and load the information into your program in a way that is efficient, safe and easy to access.
 
-Building on cars example above, the [list of classes Repl](https://www.pythonanywhere.com/user/tstorr/files/home/tstorr/Teaching%20Materials%202025/cars) has a separate module (file) for cars, and a list for the cars (listOfCars). Two cars are created and appended to the list. Finally a for loop is used to get the Make values from the car objects in the list, match them to a search criteria, retrieve the car object and print it out.
+Building on cars example above, the [list of classes example - run the main.py](https://www.pythonanywhere.com/user/tstorr/files/home/tstorr/Teaching%20Materials%202025/cars) has a separate module (file) for cars, and a list for the cars (listOfCars). Two cars are created and appended to the list. Finally a for loop is used to get the Make values from the car objects in the list, match them to a search criteria, retrieve the car object and print it out.
 
 The [cars class from csv Repl](https://replit.com/@trevorstorr/Car-Class-from-csv#main.py) is really neat! It uses a csv reader to read the csv file and then create a car object from each line and load it into the listOfCars list.
 
