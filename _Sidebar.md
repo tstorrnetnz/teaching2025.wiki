@@ -12,6 +12,8 @@
 
 [T1W5 Tuples and Lists](https://github.com/tstorrnetnz/teaching2025/wiki/T1W5%E2%80%90Tuples%E2%80%90and%E2%80%90Lists)
 
+[T1W6 Files and Modules](https://github.com/tstorrnetnz/teaching2024/wiki/T1W6-Files-&-Modules)
+
 [T1W7 Classes and Objects](https://github.com/tstorrnetnz/teaching2025/wiki/T1W7-Classes-&-Objects)
 
 T1W8 Databases
