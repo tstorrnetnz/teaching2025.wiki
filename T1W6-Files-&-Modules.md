@@ -24,5 +24,16 @@ You can import lots of pre-made modules or even build one yourself. In our case,
 ## For You To Do:
 
 1. Read through the very short [Chapter 12: Modules](https://learnpythontherightway.com/chapter/chapter-12.html)
-1. Complete the [four very quick problems in Repl.](https://replit.com/@L3python2023/Chapter-12-Modules)
+1. Complete the four problems below
+
+## Chapter 13 exercises:
+
+I suggest you create a single file containing the test scaffolding from our previous chapters, and put all functions that require tests into that file.
+1. What is the Python interpreter’s response to the following?
+    Write a program that reads a file and writes out a new file with the lines in reversed order (i.e. the
+    first line in the old file becomes the last one in the new file.)
+    Write a program that reads a file and prints only those lines that contain the substring snake.
+    Write a program that reads a text file and produces an output file which is a copy of the file, except the first five columns of each line contain a four digit line number, followed by a space. Start numbering the first line in the output file at 1. Ensure that every line number is formatted to the same width in the output file. Use one of your Python programs as test data for this exercise: your output should be a printed and numbered listing of the Python program.
+    Write a program that undoes the numbering of the previous exercise: it should read a file with numbered lines and produce another file without line numbers.
+
 
