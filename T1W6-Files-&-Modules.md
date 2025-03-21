@@ -23,9 +23,8 @@ You can import lots of pre-made modules or even build one yourself. In our case,
 
 ## For You To Do:
 
-1. Read through the very short [Chapter 12: Modules](https://learnpythontherightway.com/chapter/chapter-12.html)
 1. Complete the problems for chapters 12 and 13 below
-## Chapter 13 exercises:
+## Chapter 12 exercises:
 1. Open help for the calendar module.
     1. Try the following:
         ```
