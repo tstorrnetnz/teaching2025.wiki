@@ -38,7 +38,7 @@ Watch out for indentation in the People class.
 
 You will need to delete the database file between each run of the program.
 
-[My completed tutorial can be found here.](https://replit.com/@trevorstorr/sqlalchemytest-2#main.py)
+[My completed tutorial can be found here.](https://www.pythonanywhere.com/user/tstorr/shares/4c05d400d56b4c2090333cca528ceb65/)
 
 ## Documentation
 
