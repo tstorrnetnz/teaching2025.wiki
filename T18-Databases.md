@@ -18,7 +18,7 @@ This is really cool! SQLAlchemy is a python module that maps classes to a SQLite
 To get started in SQLAlchemy, follow this tutorial, but with the following notes/modifications to use it in repl.it
 
 Tutorial URL [https://www.youtube.com/watch?v=AKQ3XEDI9Mw](https://www.youtube.com/watch?v=AKQ3XEDI9Mw)
-**Setup to use SQLAlchemy in Repl.it**
+**Setup to use SQLAlchemy in VS Code**
 
 1. Create a new repl python project.
 1. In the shell for the project type `pip install sqlalchemy` and press enter - the shell should be next to the console.
@@ -36,7 +36,11 @@ A few changes to the code - the imports should look like below
 
 Watch out for indentation in the People class.
 
+Using Pythonanywhere, make sure you create a separate folder for the program
+
 You will need to delete the database file between each run of the program.
+
+After you have run the program, look for the database file in folder.
 
 [My completed tutorial can be found here.](https://www.pythonanywhere.com/user/tstorr/shares/4c05d400d56b4c2090333cca528ceb65/)
 
