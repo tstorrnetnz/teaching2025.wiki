@@ -28,4 +28,4 @@
 
 [Kanban Boards](https://github.com/tstorrnetnz/teaching2025/wiki/Kanban-Boards)
 
-[Github](https://github.com/tstorrnetnz/teaching2025/wiki/Github-(under-construction))
+[Github - under construction](https://github.com/tstorrnetnz/teaching2025/wiki/Github)
