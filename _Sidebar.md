@@ -21,3 +21,9 @@
 [T1W9 Python Flask](https://github.com/tstorrnetnz/teaching2025/wiki/T1W9)
 
 ## Project
+
+[Project Introduction - under construction](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Introduction
+
+### Project Tools
+
+[Kanban Boards](https://github.com/tstorrnetnz/teaching2025/wiki/Kanban-Boards)
