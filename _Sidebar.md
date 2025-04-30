@@ -31,3 +31,5 @@
 [Github - under construction](https://github.com/tstorrnetnz/teaching2025/wiki/Github)
 
 [Example Project Log](https://github.com/tstorrnetnz/teaching2025/wiki/Example-Project-Log)
+
+[Project Checklist](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Checklist)
