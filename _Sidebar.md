@@ -29,3 +29,5 @@
 [Kanban Boards](https://github.com/tstorrnetnz/teaching2025/wiki/Kanban-Boards)
 
 [Github - under construction](https://github.com/tstorrnetnz/teaching2025/wiki/Github)
+
+[Example Project Log](https://github.com/tstorrnetnz/teaching2025/wiki/Example-Project-Log)
