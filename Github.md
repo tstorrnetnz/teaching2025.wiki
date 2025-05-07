@@ -7,7 +7,9 @@ Github is used for saving different versions of your code. This means that if yo
 VSC [has a useful guide to linking with Github.](https://code.visualstudio.com/docs/sourcecontrol/github)
 
 1. The first step is to [Install the VS Code Github Pull Requests and Issues Extension.](vscode:extension/GitHub.vscode-pull-request-github)
-1. Next, Sign in to Github
-1. Then write just one line of comment (so that we have something to save - also called commit or push to Github)
-1. Finally using the [Github pane within replit](https://docs.replit.com/programming-ide/using-git-on-replit/use-gui) connect your current repl to your projects repository in Github, by pasting the URL of your Github repository in the appropriate place. Note that the URL of the repository is not the URL of the Github page [ - explanation here.](https://docs.github.com/en/get-started/using-git/getting-changes-from-a-remote-repository)
-1. Use the Github pane to make a commit to Github.
+1. Next, Sign in to Github (in the terminal use global user.name "yourusername"   AND THEN git config --global user.email "email@youremail.com" )
+1.Clone your repository that I made for you on Github by running the Git: Clone command in the Command Palette (Ctrl+Shift+P). Choose your Github repository after selecting clone from Github.
+1. Choose a folder to clone it to and then select add to workspace.
+1. Then write just one line of comment in the README.md file (so that we have something to save - also called commit or push to Github)
+1. Finally use ctrl-shift-G to get to the source control pane,enter a commit message and select the tick to commit to your local machine (save all and commit.)
+1. Last bit - to send your changes to Github, use the synchronise button. Always check your commits have been pushed to your repository.
