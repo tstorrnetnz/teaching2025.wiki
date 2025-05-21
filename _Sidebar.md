@@ -33,3 +33,6 @@
 [Example Project Log](https://github.com/tstorrnetnz/teaching2025/wiki/Example-Project-Log)
 
 [Project Checklist](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Checklist)
+
+### Project Techniques (useful Python things)
+[[People & Things(checking if the database exists,editing and deleting database entries](https://github.com/tstorrnetnz/teaching2025/wiki/People-and-Things-example)
