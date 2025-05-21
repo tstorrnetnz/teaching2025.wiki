@@ -36,3 +36,5 @@
 
 ### Project Techniques (useful Python things)
 [People & Things(checking if the database exists,editing and deleting database entries](https://github.com/tstorrnetnz/teaching2025/wiki/People-and-Things-example)
+
+[Adding and storing images in Flask](https://github.com/tstorrnetnz/teaching2025/wiki/Adding-and-Storing-Images-in-Flask)
