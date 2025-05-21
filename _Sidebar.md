@@ -38,3 +38,5 @@
 [People & Things(checking if the database exists,editing and deleting database entries](https://github.com/tstorrnetnz/teaching2025/wiki/People-and-Things-example)
 
 [Adding and storing images in Flask](https://github.com/tstorrnetnz/teaching2025/wiki/Adding-and-Storing-Images-in-Flask)
+
+[Databases - one-to-many relationships](https://github.com/tstorrnetnz/teaching2025/wiki/Databases-%E2%80%90-One%E2%80%90to%E2%80%90Many-relationships)
