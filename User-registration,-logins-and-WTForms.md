@@ -14,9 +14,7 @@ We will need to:
 1. Tag the pages that a logged in user can access, so that they can benefit from being logged in.
 
 Fortunately Python Flask can handle this relatively easily (in combination with WTForms)
-You may also need to ensute the modules below are in your Python setup by importing them using pip:
 
-![Screenshot from 2025-05-30 09-58-19](https://github.com/user-attachments/assets/14bd458f-20ad-4d30-891d-15fbb4ef345c)
 ## Tutorial
 ![Screenshot from 2024-06-06 11-04-15](https://github.com/tstorrnetnz/teaching2024/assets/17152303/caffe22c-35d8-4448-960a-03e01e724f9f)
 
@@ -24,6 +22,10 @@ No single tutorial seems to cover exactly what we need, and no more.
 
 
 The code and repl here:[Github branch of WTForms user accounts](https://github.com/tstorrnetnz/teaching2025/tree/User-accounts-WTForms) and  [Repl WTFormsUserAccountDemo](https://replit.com/@trevorstorr/WTFormsUserAccountDemo) are my attempts at combining this youtube tutorial: [ Python Flask Authentication Tutorial - Learn Flask Login ](https://www.youtube.com/watch?v=71EU8gnZqZQ) with our previous work on "pizzas/people and things". The code from the youtube tutorial can It works quite well!
+
+You may also need to ensure the modules below are in your Python setup by importing them using pip:
+
+![Screenshot from 2025-05-30 09-58-19](https://github.com/user-attachments/assets/14bd458f-20ad-4d30-891d-15fbb4ef345c)
 
 Here are my notes that I made as I was making the application. I suggest that you watch the video with my example alongside and see how I modified it to work.
 
