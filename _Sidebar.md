@@ -46,3 +46,5 @@
 [User registration, logins and WTForms](https://github.com/tstorrnetnz/teaching2025/wiki/User-registration,-logins-and-WTForms)
 
 [Passing data to and from your web pages and main.py](https://github.com/tstorrnetnz/teaching2025/wiki/Passing-data-to-and-from-your-web-pages-and-main.py)
+
+[Sending emails from your application](https://github.com/tstorrnetnz/teaching2025/wiki/Sending-emails-from-your-application)
