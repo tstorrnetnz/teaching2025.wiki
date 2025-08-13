@@ -50,3 +50,5 @@
 [Sending emails from your application](https://github.com/tstorrnetnz/teaching2025/wiki/Sending-emails-from-your-application)
 
 ### Externals
+
+[Introduction to Externals](https://github.com/tstorrnetnz/teaching2025/wiki/Introduction-to-Externals)
