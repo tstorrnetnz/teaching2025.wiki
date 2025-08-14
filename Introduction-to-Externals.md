@@ -12,11 +12,13 @@ External Exam 91908 Wednesday 12 November 2pm
 
 The area we are looking at is a really interesting topic called complexity and tractability. I find it fascinating and I hope you do too.
 
-Most of the work for this topic can be found in Chapter 11 of the CS field guide. https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/  This week you will need to read the following:
-[Read through and complete 11.1 of the CSFG](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/whats-the-big-picture/) What's the big picture?
-[Read through and complete 11.2 of the CSFG](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/algorithms-problems-and-speed-limits/) Algorithms, problems, and speed limits
-[Read through and complete 11.3 of the CSFG](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/tractability/) Tractability
-[Read through and complete 11.4 of the CSFG](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/the-travelling-salesman-problem/) The traveling Salesman problem
+### Introduction and the Traveling Salesman Problem
+
+Most of the work for this topic can be found in Chapter 11 of the CS field guide. https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/  For this section read the following:
+[Read through and complete 11.1 of the CSFG - What's the big picture?](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/whats-the-big-picture/) 
+[Read through and complete 11.2 of the CSFG - Algorithms, problems, and speed limits](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/algorithms-problems-and-speed-limits/) 
+[Read through and complete 11.3 of the CSFG- Tractability](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/tractability/)
+[Read through and complete 11.4 of the CSFG - The Traveling Salesman Problem](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/the-travelling-salesman-problem/) 
 
 For each of the chapters have a really good read and do any of the interactive activities. At the end of this you should have an idea why some problems can’t be solved precisely using an algorithm - ie we might have a good solution (determined using a heuristic algorithm) but we cannot be sure it is the correct solution (ie there might be a slightly better solution) - all because some problems scale very rapidly.
 
