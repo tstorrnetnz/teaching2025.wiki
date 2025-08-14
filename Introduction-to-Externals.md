@@ -82,10 +82,8 @@ These questions may ask you to:
 
 # Past Papers
 
-### For 91908 (Big Data)
-[2023 DCAT A](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2023/91908-cat-A-2023.pdf)
+### For 91908 (Complexity and Tractability)
 
-[2023 DCAT B](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2023/91908-cat-B-2023.pdf)
 
 ### For 91909 (Project)
 
