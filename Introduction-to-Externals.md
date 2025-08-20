@@ -22,7 +22,7 @@ Most of the work for this topic can be found in Chapter 11 of the CS field guide
 
 For each of the chapters have a really good read and do any of the interactive activities. At the end of this you should have an idea why some problems can’t be solved precisely using an algorithm - ie we might have a good solution (determined using a heuristic algorithm) but we cannot be sure it is the correct solution (ie there might be a slightly better solution) - all because some problems scale very rapidly.
 
-##Complexity
+### Complexity
 
 In computer science, **complexity** isn't just about how long a program takes to run—it's a measure of how its resource requirements, particularly **time** and **space**, grow as the size of the input increases. Think of it as a way to predict your algorithm's behavior. An algorithm might be fast for a small list of items, but will it completely grind to a halt when that list contains a million? This is where complexity analysis comes in. We use **Big O notation** to describe this scaling relationship, like O(n) or O(n²), which provides a standardized way to compare and evaluate the efficiency and scalability of different solutions to the same problem. Understanding complexity is fundamental because it's the difference between writing a program that works and writing one that performs well in the real world.
 
