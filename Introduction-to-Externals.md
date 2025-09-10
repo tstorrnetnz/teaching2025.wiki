@@ -29,6 +29,19 @@ In computer science, **complexity** isn't just about how long a program takes to
 1. Read through the [CSFG page on Complexity](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/complexity/) and complete any activities.
 
 ### Big O Notation
+**Jargon warning - this next part could be a little difficult and you may need to read it a few times**
+
+Know how many steps an algorithm takes to complete can give us an indication of how long it will take to complete. Even better than this, knowing if an algorithm is efficient with very large inputs helps us understand if an algorithm may be suitable for any particular use. Think about the Travelling Salesman Problem (TSP) - its OK to calculate with just 3 or 4 destinations, but once you get to 20, 5o or 100 destinations, knowing the correct answer is impossible because the number of combinations that need to be tested is impossible.
+
+One way of comparing and describing how an alogorithm behaves as the number of inputs/sze of the problem increases is by using something called Big-O notation.
+
+You will need to know and compare the Big-O notation for some common algorithms.
+
+
+
+1. Watch this video on [Big-O notation in 6 minutes](https://www.youtube.com/watch?v=XMUe3zFhM5c)
+1. Read through the [CSFG page on Big-O notation](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/big-o-notation/)
+
 
 # 91909 Project
 
