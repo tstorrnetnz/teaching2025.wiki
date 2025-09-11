@@ -39,6 +39,7 @@ You will need to know and compare the Big-O notation for some common algorithms.
 
 
 
+1. Watch this video on binary - [understanding base number systems](https://www.youtube.com/watch?v=ry1hpm1GXVI&t=58s)
 1. Watch this video on [logarithmic scales](https://www.youtube.com/watch?v=sBhEi4L91Sg)
 1. Watch this video on [Big-O notation in 6 minutes](https://www.youtube.com/watch?v=XMUe3zFhM5c)
 1. Read through the [CSFG page on Big-O notation](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/big-o-notation/)
