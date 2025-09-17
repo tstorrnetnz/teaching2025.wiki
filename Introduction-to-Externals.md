@@ -55,7 +55,20 @@ Common Big-O notations include (n is the size of the input):
 
 The x-axis is the size of the input and the y-axis how long the algorithm takes to complete.
 
+| Big-O Notation | Example Algorithm | Notes |
+| -------------- | ----------------- | ----- |
+| O(1)           | <ul><li>Random access of an element in an array or list</li><li>inserting at the beginning of a linked list</li></ul> | Constant time. When your calculation is not dependent on the input size, it is a constant time complexity (O(1)). |
+| O(log n)       | <ul><li>Binary search</li></ul> | Logarithmic time. When the input size is reduced by half, maybe when iterating, handling [recursion](https://joelolawanle.com/posts/recursion-in-javascript-explained-for-beginners), or whatsoever, it is a logarithmic time complexity (O(log n)). |
+| O(n)       | <ul><li>Looping through elements in a list</li></ul> | Linear time. When you have a single loop within your algorithm, it is linear time complexity (O(n)). |
+| O(n log n)       | <ul><li>Quicksort</li></ul> | Quasilinear time. When the growth rate doubles with each addition to the input, it is exponential time complexity (O2^n). |
+| O(n^2)       | <ul><li>Bubblesort</li><li>Selection sort</li></ul> | Quadratic time. When you have nested loops within your algorithm, meaning a loop in a loop, it is quadratic time complexity (O(n^2)). |
 
+| O(2^n)       | <ul><li>Recursive Fibonacci sequence</li></ul> | Exponential time. When the growth rate doubles with each addition to the input, it is exponential time complexity (O2^n). |
+| O(n!)       | <ul><li>Travelling salesman problem</li></ul> | Factorial time |
+
+
+
+Big O notations O(1), O(log n), O(n) , O(n^k), O(2^n), O(n!)
 # 91909 Project
 
 ## Introduction
