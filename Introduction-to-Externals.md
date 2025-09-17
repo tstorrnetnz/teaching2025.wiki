@@ -44,6 +44,8 @@ You will need to know and compare the Big-O notation for some common algorithms.
 1. Watch this video on [Big-O notation in 6 minutes](https://www.youtube.com/watch?v=XMUe3zFhM5c)
 1. Read through the [CSFG page on Big-O notation](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/big-o-notation/)
 
+<img width="745" height="456" alt="s_2D428973624E7FC84C7D69D11421DE762BEA6B6F3361231FCDCAE0425D14526F_1664885448372_Untitled drawio+17" src="https://github.com/user-attachments/assets/c7a9cacc-fce6-4cf9-ab36-4030e33c69da" />
+
 
 # 91909 Project
 
