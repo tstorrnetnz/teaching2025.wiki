@@ -53,6 +53,8 @@ Common Big-O notations include (n is the size of the input):
 1. O(n!)
 <img width="745" height="456" alt="s_2D428973624E7FC84C7D69D11421DE762BEA6B6F3361231FCDCAE0425D14526F_1664885448372_Untitled drawio+17" src="https://github.com/user-attachments/assets/c7a9cacc-fce6-4cf9-ab36-4030e33c69da" />
 
+The x-axis is the size of the input and the y-axis how long the algorithm takes to complete.
+
 
 # 91909 Project
 
