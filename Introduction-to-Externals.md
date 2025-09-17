@@ -54,11 +54,14 @@ Common Big-O notations include (n is the size of the input):
 <img width="745" height="456" alt="s_2D428973624E7FC84C7D69D11421DE762BEA6B6F3361231FCDCAE0425D14526F_1664885448372_Untitled drawio+17" src="https://github.com/user-attachments/assets/c7a9cacc-fce6-4cf9-ab36-4030e33c69da" />
 
 The x-axis is the size of the input and the y-axis how long the algorithm takes to complete.
+![Comparison_computational_complexity](https://github.com/user-attachments/assets/1c9a4c21-84c9-4986-952f-551d79ccb89c)
+
+
 
 | Big-O Notation | Example Algorithm | Notes |
 | -------------- | ----------------- | ----- |
 | O(1)           | <ul><li>Random access of an element in an array or list</li><li>inserting at the beginning of a linked list</li></ul> | Constant time. When your calculation is not dependent on the input size, it is a constant time complexity (O(1)). |
-| O(log n)       | <ul><li>Binary search</li></ul> | Logarithmic time. When the input size is reduced by half, maybe when iterating, handling [recursion](https://joelolawanle.com/posts/recursion-in-javascript-explained-for-beginners), or whatsoever, it is a logarithmic time complexity (O(log n)). |
+| O(log n)       | <ul><li>Binary search</li></ul> | Logarithmic time. When the input size is reduced by half, maybe when iterating, handling [recursion](https://joelolawanle.com/posts/recursion-in-javascript-explained-for-beginners), or whatsoever, it is a logarithmic time complexity (O(log n)). [Binary search animation](https://yongdanielliang.github.io/animation/web/BinarySearchNew.html) [Another binary search animation](https://liveexample.pearsoncmg.com/liang/animation/web/BinarySearch.html)|
 | O(n)       | <ul><li>Looping through elements in a list</li></ul> | Linear time. When you have a single loop within your algorithm, it is linear time complexity (O(n)). |
 | O(n log n)       | <ul><li>Quicksort</li></ul> | Quasilinear time. When the growth rate doubles with each addition to the input, it is exponential time complexity (O2^n). |
 | O(n^2)       | <ul><li>Bubblesort</li><li>Selection sort</li></ul> | Quadratic time. When you have nested loops within your algorithm, meaning a loop in a loop, it is quadratic time complexity (O(n^2)). |
