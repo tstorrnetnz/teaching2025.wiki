@@ -16,7 +16,7 @@
 
 [T1W7 Classes and Objects](https://github.com/tstorrnetnz/teaching2025/wiki/T1W7-Classes-&-Objects)
 
-[T1W8 Databases](https://github.com/tstorrnetnz/teaching2025/wiki/T18-Databases)
+[T1W8 Databases](https://github.com/tstorrnetnz/teaching2025/wiki/T1W8-Databases)
 
 [T1W9 Python Flask](https://github.com/tstorrnetnz/teaching2025/wiki/T1W9)
 
