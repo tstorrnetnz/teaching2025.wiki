@@ -77,7 +77,7 @@ Some common examples include:
 | O(n log n) | sorting a deck of playing cards (using merge sort) |
 | O(n^2) | checking if you have everything on your shopping list in your trolley - one at a time) |
 
-Best, worst and average case of time complexities
+### Best, worst and average case of time complexities
 
 The best case of an algorithm is the minimum number of steps required for completion.
 
