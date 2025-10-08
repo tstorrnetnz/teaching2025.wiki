@@ -60,8 +60,8 @@ The x-axis is the size of the input and the y-axis how long the algorithm takes 
 
 | Big-O Notation | Example Algorithm | Notes |
 | -------------- | ----------------- | ----- |
-| O(1)           | <ul><li>Random access of an element in an array or list</li><li>inserting at the beginning of a linked list</li></ul> | Constant time. When your calculation is not dependent on the input size, it is a constant time complexity (O(1)). |
-| O(log n)       | <ul><li>Binary search</li></ul> | Logarithmic time. When the input size is reduced by half, maybe when iterating, handling [recursion](https://joelolawanle.com/posts/recursion-in-javascript-explained-for-beginners), or whatsoever, it is a logarithmic time complexity (O(log n)). [Binary search animation](https://yongdanielliang.github.io/animation/web/BinarySearchNew.html) [Another binary search animation](https://liveexample.pearsoncmg.com/liang/animation/web/BinarySearch.html)|
+| O(1)           | <ul><li>Random access of an element in an array or list</li><li>inserting at the beginning of a linked list</li></ul> | Constant time. When your calculation is not dependent on the input size, it is a constant time complexity (O(1)).|
+| O(log n)       | <ul><li>Binary search</li></ul> | Logarithmic time. When the input size is reduced by half, maybe when iterating, handling [recursion](https://joelolawanle.com/posts/recursion-in-javascript-explained-for-beginners), or whatsoever, it is a logarithmic time complexity (O(log n)). [Binary search animation](https://yongdanielliang.github.io/animation/web/BinarySearchNew.html) [Another binary search animation](https://liveexample.pearsoncmg.com/liang/animation/web/BinarySearch.html)  <ul><li>Best case</li>|
 | O(n)       | <ul><li>Looping through elements in a list</li></ul> | Linear time. When you have a single loop within your algorithm, it is linear time complexity (O(n)). [Linear vs Binary Search](https://www.cs.usfca.edu/~galles/visualization/Search.html)|
 | O(n log n)       | <ul><li>Quicksort</li></ul> | Quasilinear time. When the growth rate doubles with each addition to the input, it is exponential time complexity (O2^n). [Quicksort animation](https://yongdanielliang.github.io/animation/web/QuickSortNew.html) |
 | O(n^2)       | <ul><li>Bubblesort</li><li>Selection sort</li></ul> | Quadratic time. When you have nested loops within your algorithm, meaning a loop in a loop, it is quadratic time complexity (O(n^2)). [Bubble sort animation](https://liveexample.pearsoncmg.com/dsanimation13ejava/BubbleSorteBook.html) |
@@ -76,6 +76,18 @@ Some common examples include:
 | O(n) | reading a book |
 | O(n log n) | sorting a deck of playing cards (using merge sort) |
 | O(n^2) | checking if you have everything on your shopping list in your trolley - one at a time) |
+
+Best, worst and average case of time complexities
+
+The best case of an algorithm is the minimum number of steps required for completion.
+
+The worst case is the maximum number of steps required for completion.
+
+The average case is based on probability.
+
+The worst case is often used to give an indication if the algorithm is suitable.
+
+E.g. for O(n), best case is 1, worst case is n and average - if the elements are sorted would be n/2.
 
 
 Big O notations O(1), O(log n), O(n) , O(n^k), O(2^n), O(n!)
