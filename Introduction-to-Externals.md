@@ -96,7 +96,7 @@ Computer scientists often draw a line between algorithms that require exponentia
 The word "exponential" is often used inaccurately in casual use, often to refer to something that grows quickly. But the real meaning of "exponential" is that it has n in the exponent, such as 2n, 3n, or even nn (which is similar to n!). This means that n2, or even n5 is not not exponential, since n is not in the exponent. They grow quite quickly as n increases, but they are nothing like as bad as 2n.
 
 The video below gives an introduction to the P vs NP problem and why it is important.
-[P vs. NP and the Computational Complexity Zoo](https://www.youtube.com/watch?v=YX40hbAHx3s)
+[P vs. NP and the Computational Complexity Zoo](https://www.youtube.com/watch?v=YX40hbAHx3s) Note that you only need to watch up to about 8:10. After then it gets really beyond NCEA Level 3!
 
 # 91909 Project
 
