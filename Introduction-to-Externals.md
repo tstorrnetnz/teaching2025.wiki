@@ -91,7 +91,9 @@ E.g. for O(n), best case is 1, worst case is n and average - if the elements are
 
 ### P vs NP
 
-Computer scientists often draw a line between algorithms that require exponential time (that is, they are O(2n) or worse), and those that require polynomial time, which require times like O(n2), O(n3), O(n4) and so on including things like O(n) and O(logn). The latter ones are referred to as “polynomial time”, since the amount of time they take is proportional to a polynomial. Those that are O(2n) or worse are sometimes loosely referred to as “non-polynomial”, although “exponential” or “superpolynomial” is probably a better descriptionBig O notations O(1), O(log n), O(n) , O(n^k), O(2^n), O(n!).
+Computer scientists often draw a line between algorithms that require exponential time (that is, they are O(2n) or worse), and those that require polynomial time, which require times like O(n2), O(n3), O(n4) and so on including things like O(n) and O(logn). The latter ones are referred to as “polynomial time”, since the amount of time they take is proportional to a polynomial. 
+
+Those that are O(2n) or worse are sometimes loosely referred to as “non-polynomial”, although “exponential” or “superpolynomial” is probably a better descriptionBig O notations O(1), O(log n), O(n) , O(n^k), O(2^n), O(n!).
 
 The word "exponential" is often used inaccurately in casual use, often to refer to something that grows quickly. But the real meaning of "exponential" is that it has n in the exponent, such as 2n, 3n, or even nn (which is similar to n!). This means that n2, or even n5 is not not exponential, since n is not in the exponent. They grow quite quickly as n increases, but they are nothing like as bad as 2n.
 
