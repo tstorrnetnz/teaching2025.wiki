@@ -98,6 +98,8 @@ The word "exponential" is often used inaccurately in casual use, often to refer 
 The video below gives an introduction to the P vs NP problem and why it is important.
 [P vs. NP and the Computational Complexity Zoo](https://www.youtube.com/watch?v=YX40hbAHx3s) Note that you only need to watch up to about 8:10. After then it gets really beyond NCEA Level 3!
 
+Another video to help you understand P vs NP is this one [Biggest Puzzle in Computer Science: P vs NP](https://www.youtube.com/watch?v=pQsdygaYcE4). Again the sections between 4:05 - 7:05 and after 15:33 are not that relevant - but if you have time do watch them.
+
 # 91909 Project
 
 ## Introduction
