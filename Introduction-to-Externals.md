@@ -133,7 +133,7 @@ cause many of the NP-complete problems solve important real world problems (like
 
 While it seems unlikely, it is possible that someone will find a polynomial time algorithm for an NP-complete problem, in which case we’ll have one for all NP-complete problems! This might seem positive, since we can then optimal decisions about things like transport and timetabling, but one interesting social consequence of this is that it also means that cryptographic methods relying on the algorithms to take exponential time may now be useless. In fact, a solution to any NP-complete problem would be like the discovery of nuclear fission - it is both an incredible benefit, and a huge threat! There’s a [thriller movie](https://en.wikipedia.org/wiki/Travelling_Salesman_(2012_film)) that imagines a group solving the TSP problem, and the consequences.
 
-Test your self
+### Test your self
 
 Have a look [at these questions and exercises](https://github.com/tstorrnetnz/teaching2025/blob/main/questions.pdf). Note - these are not practice questions -just some exercises to text your knowledge.
 
