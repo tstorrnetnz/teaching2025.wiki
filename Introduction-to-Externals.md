@@ -109,11 +109,11 @@ Another video to help you understand P vs NP is this one [Biggest Puzzle in Comp
 
 Polynomial time algorithms are generally referred to as “tractable”, because chances are a powerful enough computer will be able to run them in a reasonable time, even if n is fairly big. Exponential (or non-polynomial) time algorithms are generally referred to as “intractable”, because even if the algorithm runs fast enough for a given value of n, it will probably be too slow if n increases by just a small amount. Of course, some polynomial time algorithms are also too slow to use, but it’s a simple distinction that usually provides a good warning if things are going to get out of hand.
 
-[Read through this detailed explainer of tractability](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/tractability/)
+1. [Read through this detailed explainer of tractability](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/tractability/)
 
-[Read through this detailed explainer of how tractability relates to the travelling salesman problem](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/the-travelling-salesman-problem/)
+1. [Read through this detailed explainer of how tractability relates to the travelling salesman problem](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/the-travelling-salesman-problem/)
 
-[Read through this explainer of the bin packing problem and how it relates to tractability](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/bin-packing-problem/)
+1. [Read through this explainer of the bin packing problem and how it relates to tractability](https://www.csfieldguide.org.nz/en/chapters/complexity-and-tractability/bin-packing-problem/)
 
 
 
