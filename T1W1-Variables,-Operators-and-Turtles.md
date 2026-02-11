@@ -71,7 +71,7 @@ For this lesson, you will be required to complete the  exercises below.
 
 Create a file for your solutions in the `T1W1 solutions` folder called T1W1TurtleProblems.py .
 
-Create an account in [Trinket.io](https://trinket.io/signup). For the turtle problems below, create your solution in Trinket, but once working, copy your code into the correct file in pythonanywhere. (TI =  do in Trinket.io first, then copy to pythonanywhere, PA = OK to do in pythonanywhere from the start)
+Create an account in [Trinket.io](https://trinket.io/signup). For the turtle problems below, create your solution in Trinket, but once working, copy your code into the correct file in pythonanywhere. **(TI =  do in Trinket.io first, then copy to Github, PA = OK to do in pythonanywhere from the start - or in your own python environment and then copy to github)**
 
 
 1. Write a program that prints `We like Python's turtles!` 1000 times. (PA)
