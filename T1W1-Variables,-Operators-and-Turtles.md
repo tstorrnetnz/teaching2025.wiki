@@ -1,6 +1,8 @@
 We should be very familiar with variables such as integers, strings, doubles etc as well as operators such as addition, subtraction, multiplication, division and modulus. This week we will see how much you have remembered.
 
-In the "For you to do:" section you are some problems that you need to do. They get more difficult as you progress. Complete you answers in pythonanywhere (PA) - use comments to separate the answers.
+In the "For you to do:" section you are some problems that you need to do. They get more difficult as you progress. Complete you answers in pythonanywhere (PA) - use comments to separate the answers. Note: if you have a working python environment on your own computer then you are free to use that environment for the pythonanywhere problems.
+
+**All your solutions to these initial problems should be copied into the exercises branch of your Github repository.**
 
 We are also going to have a refresh about a few other aspects of Python Programming by completing the problems in the Turtles Trinket.io - see below.
 
