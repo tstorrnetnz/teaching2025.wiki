@@ -9,10 +9,7 @@ The problems for you to do this week [can be found below](https://github.com/tst
 
 I have reduced the number of questions to essential ones only.
 
-Here are the examples that I used in teaching:
 
-1. [Example of for and while loops including unit tests](https://www.pythonanywhere.com/user/tstorr/shares/b22fca8bbc514f8e9bdd91ce82893b92/)
-1. [Example of while loop used for input testing](https://www.pythonanywhere.com/user/tstorr/shares/beed2f035bc448409abcbfba392fcfb1/)
 
 ## Chapter 7 Exercises
 
