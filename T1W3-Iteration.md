@@ -5,7 +5,7 @@ You should be familiar with two types of loops, for and while.
 By the way, iteration means to perform something again and again.
 
 ## For you to do
-The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W3-Iteration#chapter-7-exercises) and the supporting material in [Chapter 7 ](https://learnpythontherightway.com/chapter/chapter-7.html) will help you revise iteration.
+The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W3-Iteration#chapter-7-exercises) and the supporting material in [Chapter 7(PDF) or 8 (website) ](https://runestone.academy/ns/books/published/thinkcspy/MoreAboutIteration/toctree.html) will help you revise iteration.
 
 I have reduced the number of questions to essential ones only.
 
