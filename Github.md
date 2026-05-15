@@ -7,7 +7,7 @@ Github is used for saving different versions of your code. This means that if yo
 VSC [has a useful guide to linking with Github.](https://code.visualstudio.com/docs/sourcecontrol/github)
 
 1. The first step is to [Install the VS Code Github Pull Requests and Issues Extension.](vscode:extension/GitHub.vscode-pull-request-github)
-1. Next, Sign in to Github (in the terminal use global user.name "yourusername"   AND THEN git config --global user.email "email@youremail.com")
+1. Next, Sign in to Github (in the terminal use git config --global user.name "yourusername"   AND THEN git config --global user.email "email@youremail.com")
 1. Clone your repository that I made for you on Github by running the Git: Clone command in the Command Palette (Ctrl+Shift+P). Choose your Github repository after selecting clone from Github.
 1. Choose a folder to clone it to and then select add to workspace.
 1. Then write just one line of comment in the README.md file (so that we have something to save - also called commit or push to Github)
