@@ -55,4 +55,6 @@
 
 [91908 Complexity and Tractability](https://github.com/tstorrnetnz/teaching2025/wiki/Introduction-to-Externals#91908-complexity-and-tractability)
 
+[91908 Big Data Revision Notes](https://github.com/tstorrnetnz/teaching2025/wiki/AS91908:-Big-Data-Revision-Notes)
+
 [91909 Project](https://github.com/tstorrnetnz/teaching2025/wiki/Introduction-to-Externals#91909-project)
