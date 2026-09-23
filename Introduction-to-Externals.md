@@ -3,8 +3,8 @@ The externals (quick reminder 2 * 3 credits each), are a DCAT (91909 project) an
 
 ## Assessment dates
 
-DCAT - 91909 - week of 8 - 12 September 2025
-External Exam 91908 Wednesday 12 November 2pm
+
+External Exam 91908 Tuesday 10 November 2pm
 
 # 91908 Complexity and Tractability
 
